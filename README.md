@@ -1,5 +1,15 @@
 # Media Mentions Tracker
 
+![Java](https://img.shields.io/badge/Java-17-orange)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.2-brightgreen)
+![MySQL](https://img.shields.io/badge/MySQL-8.0-blue)
+![MongoDB](https://img.shields.io/badge/MongoDB-7-green)
+![Kafka](https://img.shields.io/badge/Apache%20Kafka-3.7-black)
+![Docker](https://img.shields.io/badge/Docker-Compose-blue)
+![CI](https://img.shields.io/badge/CI-GitHub%20Actions-blue)
+
+**Topics:** `java` · `spring-boot` · `rest-api` · `microservices` · `kafka` · `mysql` · `mongodb` · `docker` · `distributed-systems`
+
 A portfolio backend that ingests brand **mentions** from media sources, processes them
 asynchronously to assign sentiment, and exposes a REST API to query them. Built to
 exercise the exact stack in the **Meltwater Software Engineer (Level 2)** posting.
